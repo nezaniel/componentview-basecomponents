@@ -7,7 +7,7 @@ namespace Nezaniel\ComponentView\BaseComponents\Presentation\Block\JavaScript;
 use Neos\Flow\Annotations as Flow;
 use PackageFactory\ComponentEngine\ComponentInterface;
 
-/** @deprecated use ComponentCollection<AbstractJavaScript> instead */
+/** @deprecated use ComponentList<AbstractJavaScript> instead */
 #[Flow\Proxy(false)]
 final readonly class JavaScripts implements ComponentInterface
 {

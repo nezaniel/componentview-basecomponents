@@ -7,7 +7,7 @@ namespace Nezaniel\ComponentView\BaseComponents\Presentation\Block\Stylesheet;
 use Neos\Flow\Annotations as Flow;
 use PackageFactory\ComponentEngine\ComponentInterface;
 
-/** @deprecated use ComponentCollection<Stylesheet> instead */
+/** @deprecated use ComponentList<Stylesheet> instead */
 #[Flow\Proxy(false)]
 final readonly class Stylesheets implements ComponentInterface
 {
