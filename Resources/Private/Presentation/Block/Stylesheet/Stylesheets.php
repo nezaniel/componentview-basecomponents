@@ -5,12 +5,15 @@ declare(strict_types=1);
 namespace Nezaniel\ComponentView\BaseComponents\Presentation\Block\Stylesheet;
 
 use Neos\Flow\Annotations as Flow;
+use PackageFactory\ComponentEngine\ArtifactTraversal;
 use PackageFactory\ComponentEngine\ComponentInterface;
 
 /** @deprecated use ComponentList<Stylesheet> instead */
 #[Flow\Proxy(false)]
 final readonly class Stylesheets implements ComponentInterface
 {
+    use ArtifactTraversal;
+
     /**
      * @param array<int|string,Stylesheet|InlineStylesheet> $stylesheets
      */

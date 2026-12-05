@@ -5,12 +5,15 @@ declare(strict_types=1);
 namespace Nezaniel\ComponentView\BaseComponents\Presentation\Block\Link;
 
 use Neos\Flow\Annotations as Flow;
+use PackageFactory\ComponentEngine\ArtifactTraversal;
 use PackageFactory\ComponentEngine\ComponentInterface;
 
 /** @deprecated use ComponentList<Link> instead */
 #[Flow\Proxy(false)]
 final readonly class Links implements ComponentInterface
 {
+    use ArtifactTraversal;
+
     /**
      * @var array<int|string,Link>
      */

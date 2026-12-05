@@ -5,12 +5,15 @@ declare(strict_types=1);
 namespace Nezaniel\ComponentView\BaseComponents\Presentation\Block\JavaScript;
 
 use Neos\Flow\Annotations as Flow;
+use PackageFactory\ComponentEngine\ArtifactTraversal;
 use PackageFactory\ComponentEngine\ComponentInterface;
 
 /** @deprecated use ComponentList<AbstractJavaScript> instead */
 #[Flow\Proxy(false)]
 final readonly class JavaScripts implements ComponentInterface
 {
+    use ArtifactTraversal;
+
     /**
      * @param array<int|string,AbstractJavaScript|string> $javaScripts
      */
